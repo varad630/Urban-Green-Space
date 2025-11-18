@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Green Spaces - Creating Greener Cities</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Leaf decorations -->
+    <div class="leaf" style="left: 5%; animation-delay: 0s;"></div>
+    <div class="leaf" style="left: 15%; animation-delay: 2s;"></div>
+    <div class="leaf" style="left: 25%; animation-delay: 4s;"></div>
+    <div class="leaf" style="left: 35%; animation-delay: 6s;"></div>
+    <div class="leaf" style="left: 45%; animation-delay: 8s;"></div>
+    <div class="leaf" style="left: 55%; animation-delay: 10s;"></div>
+    <div class="leaf" style="left: 65%; animation-delay: 12s;"></div>
+    <div class="leaf" style="left: 75%; animation-delay: 14s;"></div>
+    <div class="leaf" style="left: 85%; animation-delay: 16s;"></div>
+    <div class="leaf" style="left: 95%; animation-delay: 18s;"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-header">
+                <i class="fas fa-leaf glow"></i>
+                <h1>Urban Green Spaces</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="btn nav-btn">Home</a></li>
+                    <li><a id="profileLink" href="#profile" class="btn nav-btn">Profile</a></li>
+                    <li><a href="#about" class="btn nav-btn">About & Contact</a></li>
+                    <li><a href="#reviews" class="btn nav-btn">Reviews</a></li>
+                    <li><a href="#effects" class="btn nav-btn">Effects</a></li>
+                    <li><a href="#ideas" class="btn nav-btn">Unique Ideas</a></li>
+                    <li><a href="#changes" class="btn nav-btn">How It's Changing</a></li>
+                    <li><a href="#blogs" class="btn nav-btn">Blogs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Added Images -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1 class="float">Creating Greener Urban Environments</h1>
+            <p>Discover how urban green spaces improve city life, promote well-being, and create sustainable communities for future generations.</p>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+        <!-- Added Image Gallery in Hero for Visual Appeal -->
+        <div class="hero-gallery">
+            <img src="images/urban10.jpg" alt="Urban Park" class="hero-image fade-in">
+            <img src="images/urban 11.jpg" alt="Green Roof" class="hero-image fade-in" style="animation-delay: 0.3s;">
+            <img src="images/urban9.jpg" alt="Community Garden" class="hero-image fade-in" style="animation-delay: 0.6s;">
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <div class="content-column">
+                <!-- About Green Spaces Section with Added Image -->
+                <section class="content-section" id="about">
+                    <h2>About Urban Green Spaces</h2>
+                    <img src="images/urban10.jpg" alt="Urban Forest" class="section-image">
+                    <p>Urban green spaces are areas within cities that are partially or completely covered with vegetation. These spaces include parks, gardens, green roofs, urban forests, and other natural areas that provide environmental, social, and economic benefits to urban residents.</p>
+                    <p>Well-designed green spaces can transform concrete jungles into vibrant, healthy environments. They serve as essential components of sustainable urban development, helping to mitigate the urban heat island effect, improve air quality, and provide recreational opportunities for city dwellers.</p>
+                    
+                    <div class="topic-grid">
+                        <div class="topic-card" onclick="showTopic('design')">
+                            <h3><i class="fas fa-pencil-ruler"></i> Garden Design</h3>
+                            <p>Learn about principles for creating functional and beautiful urban gardens that maximize limited space.</p>
+                        </div>
+                        <div class="topic-card" onclick="showTopic('corporate')">
+                            <h3><i class="fas fa-building"></i> Corporate Green Spaces</h3>
+                            <p>Discover how businesses can incorporate green spaces to improve employee well-being and sustainability.</p>
+                        </div>
+                        <div class="topic-card" onclick="showTopic('community')">
+                            <h3><i class="fas fa-users"></i> Community Gardens</h3>
+                            <p>Explore how community gardens foster social connections and provide fresh produce in urban areas.</p>
+                        </div>
+                        <div class="topic-card" onclick="showTopic('policy')">
+                            <h3><i class="fas fa-landmark"></i> Urban Planning Policies</h3>
+                            <p>Understand the role of government policies in promoting and maintaining urban green spaces.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Effects Section with Added Image -->
+                <section class="content-section" id="effects">
+                    <h2>Effects of Urban Green Spaces</h2>
+                    <img src="images/iop.jpg" alt="Biodiversity in City" class="section-image">
+                    <p>Urban green spaces provide numerous benefits that positively impact both the environment and human well-being:</p>
+                    <ul>
+                        <li><strong>Environmental Benefits:</strong> Improved air quality, reduced urban heat island effect, stormwater management, and increased biodiversity.</li>
+                        <li><strong>Health Benefits:</strong> Reduced stress, improved mental health, increased physical activity, and lower rates of respiratory diseases.</li>
+                        <li><strong>Social Benefits:</strong> Enhanced community cohesion, reduced crime rates, and increased property values.</li>
+                        <li><strong>Economic Benefits:</strong> Tourism attraction, job creation in maintenance and landscaping, and reduced healthcare costs.</li>
+                    </ul>
+                    <p>Research shows that access to green spaces can significantly improve quality of life in urban areas, making cities more livable and sustainable.</p>
+                </section>
+
+                <!-- Unique Ideas Section with Added Images -->
+                <section class="content-section" id="ideas">
+                    <h2>Unique Ideas for Urban Green Spaces</h2>
+                    <p>Innovative approaches to urban greening are transforming cities worldwide. Here are some creative ideas:</p>
+                    
+                    <h3>Vertical Gardens and Green Walls</h3>
+                    <img src="images/op.jpg" alt="Vertical Garden" class="idea-image">
+                    <p>Utilize vertical surfaces to create living walls that improve air quality and provide aesthetic value in dense urban areas.</p>
+                    
+                    <h3>Pocket Parks</h3>
+                    <img src="images/urban.jpg" alt="Pocket Park" class="idea-image">
+                    <p>Transform small, underutilized urban spaces into mini-parks that provide greenery and seating areas for residents.</p>
+                    
+                    <h3>Green Roofs</h3>
+                    <img src="images/urban1.jpg" alt="Green Roof" class="idea-image">
+                    <p>Convert building rooftops into green spaces that reduce energy consumption, manage stormwater, and create habitats for wildlife.</p>
+                    
+                    <h3>Edible Landscapes</h3>
+                    <img src="/images/urban1.jpg" alt="Edible Landscape" class="idea-image">
+                    <p>Incorporate fruit trees, vegetable gardens, and edible plants into public spaces to provide fresh food and educational opportunities.</p>
+                    
+                    <h3>Mobile Gardens</h3>
+                    <img src="images/urban2.jpg" alt="Mobile Garden" class="idea-image">
+                    <p>Create gardens on wheels that can be moved to different locations, bringing greenery to various neighborhoods.</p>
+                </section>
+
+                <!-- How It's Changing Section with Added Image -->
+                <section class="content-section" id="changes">
+                    <h2>How Urban Green Spaces Are Changing</h2>
+                    <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Modern Green Space" class="section-image">
+                    <p>The approach to urban green spaces is evolving in response to climate change, urbanization, and technological advancements:</p>
+                    
+                    <h3>Climate-Adaptive Design</h3>
+                    <p>Green spaces are being designed to withstand extreme weather events, with drought-resistant plants and improved drainage systems.</p>
+                    
+                    <h3>Technology Integration</h3>
+                    <p>Smart irrigation systems, sensor networks, and data analytics are being used to optimize maintenance and monitor environmental benefits.</p>
+                    
+                    <h3>Multi-Functional Spaces</h3>
+                    <p>Modern green spaces serve multiple purposes, combining recreation, stormwater management, biodiversity conservation, and food production.</p>
+                    
+                    <h3>Community-Led Initiatives</h3>
+                    <p>There's a growing trend of community-driven green space projects that empower residents to shape their local environments.</p>
+                    
+                    <h3>Policy Integration</h3>
+                    <p>Green infrastructure is increasingly being incorporated into urban planning policies and sustainability frameworks.</p>
+                </section>
+
+                <!-- Blogs Section -->
+                <section class="content-section" id="blogs">
+                    <h2>Environmental Blogs on Greenery</h2>
+                    <p>Explore our latest articles on sustainable urban greenery, environmental impacts, and innovative green solutions.</p>
+                    
+                    <div class="blog-grid">
+                        <div class="blog-card fade-in">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Sustainable Urban Forests" class="blog-image">
+                            <div class="blog-content">
+                                <span class="blog-date">September 20, 2025</span>
+                                <h3>The Rise of Urban Forests: Breathing Life into Concrete Jungles</h3>
+                                <p>Discover how urban forests are revolutionizing city planning by combating climate change and enhancing biodiversity in metropolitan areas.</p>
+                                <a href="#" class="btn blog-btn">Read More</a>
+                            </div>
+                        </div>
+                        <div class="blog-card fade-in" style="animation-delay: 0.3s;">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Green Roofs Impact" class="blog-image">
+                            <div class="blog-content">
+                                <span class="blog-date">August 15, 2025</span>
+                                <h3>Green Roofs: The Unsung Heroes of Urban Sustainability</h3>
+                                <p>Explore the multifaceted benefits of green roofs, from energy savings to stormwater management, and why every building should have one.</p>
+                                <a href="#" class="btn blog-btn">Read More</a>
+                            </div>
+                        </div>
+                        <div class="blog-card fade-in" style="animation-delay: 0.6s;">
+                            <img src="images/urban.jpg" alt="Community Greenery" class="blog-image">
+                            <div class="blog-content">
+                                <span class="blog-date">July 10, 2025</span>
+                                <h3>Community Gardens: Fostering Connections Through Greenery</h3>
+                                <p>Learn how community gardens not only provide fresh produce but also build stronger neighborhood bonds and promote mental health.</p>
+                                <a href="#" class="btn blog-btn">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Profile Section -->
+                <section class="content-section" id="profile">
+                    <h2>Profile</h2>
+                    <div id="profileContent">
+                        <p>Please log in to view your profile.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Reviews Section (Adjusted Size) -->
+            <div class="reviews-column">
+                <section class="reviews-section" id="reviews">
+                    <h2>Reviews & Suggestions</h2>
+                    <p>Share your thoughts, experiences, and ideas about urban green spaces. Your input helps us improve and promote greener cities.</p>
+                    
+                    <div class="review-form" id="reviewFormContainer">
+                        <h3>Share Your Review</h3>
+                        <form id="reviewForm">
+                            <div class="form-group">
+                                <label for="reviewTitle">Title</label>
+                                <input type="text" id="reviewTitle" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reviewContent">Your Review</label>
+                                <textarea id="reviewContent" required></textarea>
+                            </div>
+                            <button type="submit" class="btn" id="submitReview">Submit Review</button>
+                        </form>
+                    </div>
+                    
+                    <div class="review-list" id="reviewList">
+                        <!-- Dynamic reviews will be loaded here -->
+                    </div>
+
+                    <!-- Sample Reviews -->
+                    <div class="sample-reviews">
+                        <h3>Community Voices</h3>
+                        <div class="review-item sample-review fade-in">
+                            <div class="review-header">
+                                <span class="review-author">Emma Green</span>
+                                <span class="review-date">September 15, 2023</span>
+                            </div>
+                            <h4>Transformed My Neighborhood!</h4>
+                            <p>The new pocket park in our area has brought so much life to the community. It's a great place for kids to play and for us to connect with neighbors.</p>
+                        </div>
+                        <div class="review-item sample-review fade-in" style="animation-delay: 0.3s;">
+                            <div class="review-header">
+                                <span class="review-author">Liam Carter</span>
+                                <span class="review-date">August 20, 2023</span>
+                            </div>
+                            <h4>Love the Green Roofs</h4>
+                            <p>Seeing green roofs on office buildings downtown is so refreshing. They make the city feel alive and help cool the area during summer!</p>
+                        </div>
+                        <div class="review-item sample-review fade-in" style="animation-delay: 0.6s;">
+                            <div class="review-header">
+                                <span class="review-author">Sophia Patel</span>
+                                <span class="review-date">July 10, 2023</span>
+                            </div>
+                            <h4>Community Gardens Are Amazing</h4>
+                            <p>Joining our local community garden has been a game-changer. Fresh veggies and new friends—what more could you ask for?</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>We are dedicated to promoting and enhancing urban green spaces for healthier, more sustainable cities.</p>
+                    <p>Our mission is to raise awareness about the importance of green infrastructure in urban environments.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Green Spaces</a></li>
+                        <li><a href="#effects">Effects</a></li>
+                        <li><a href="#ideas">Unique Ideas</a></li>
+                        <li><a href="#changes">How It's Changing</a></li>
+                        <li><a href="#blogs">Blogs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section" id="contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@urbangreenspaces.org</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Green Street, Eco City</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Urban Green Spaces. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLogin">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#" id="switchToSignup">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeSignup">&times;</span>
+            <h1>Create an Account</h1>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupConfirm">Confirm Password</label>
+                    <input type="password" id="signupConfirm" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Sign Up</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    
+    <!-- App Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
